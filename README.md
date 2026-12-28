@@ -20,3 +20,5 @@ El proyecto abarca el ciclo completo de un analista de datos:
 * **Entorno:** Google Colab
 * **Librerías Principales:** Pandas, NumPy, Matplotlib, Seaborn, Plotly
 * **Visualizaciones:** Power BI
+  
+  
